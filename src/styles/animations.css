@@ -1,0 +1,27 @@
+/* Keyframes pendukung (animasi utama digerakkan oleh motion/react) */
+
+@keyframes shimmer {
+  0% {
+    background-position: -320px 0;
+  }
+  100% {
+    background-position: 320px 0;
+  }
+}
+
+.shimmer {
+  background: linear-gradient(
+    90deg,
+    var(--color-cream) 0%,
+    var(--color-pink) 50%,
+    var(--color-cream) 100%
+  );
+  background-size: 640px 100%;
+  animation: shimmer 1.8s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shimmer {
+    animation: none;
+  }
+}

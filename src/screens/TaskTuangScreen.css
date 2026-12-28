@@ -1,0 +1,56 @@
+.task-tuang-screen {
+  background-color: var(--color-cream);
+  padding-bottom: calc(var(--safe-area-bottom) + var(--space-4));
+  gap: var(--space-3);
+}
+
+.tuang-stage {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tuang-svg {
+  height: 100%;
+  max-height: 380px;
+  width: auto;
+  max-width: 100%;
+  display: block;
+}
+
+.tuang-hold {
+  min-height: 68px;
+  width: 100%;
+  font-size: var(--text-lg);
+  font-weight: var(--weight-bold);
+  color: var(--color-text);
+  background-color: var(--color-pink-dark);
+  border: var(--border-width) solid var(--color-text);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  flex-shrink: 0;
+  transition: background-color 120ms ease;
+}
+
+.tuang-hold.is-pouring {
+  background-color: #FFB3D1;
+  box-shadow: 0 1px 0 var(--color-text);
+  transform: translateY(3px);
+}
+
+.tuang-hold.is-zone {
+  background-color: var(--color-matcha);
+}
+
+.tuang-hold:disabled {
+  opacity: 0.55;
+  box-shadow: none;
+  cursor: not-allowed;
+}

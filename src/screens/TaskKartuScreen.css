@@ -1,0 +1,68 @@
+.task-kartu-screen {
+  background-color: var(--color-cream);
+  padding-bottom: calc(var(--safe-area-bottom) + var(--space-4));
+  gap: var(--space-3);
+}
+
+.kartu-grid {
+  position: relative;
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-auto-rows: 1fr;
+  gap: 10px;
+  align-content: center;
+  min-height: 0;
+}
+
+.kartu-card {
+  position: relative;
+  width: 100%;
+  min-height: 84px;
+  perspective: 700px;
+  padding: 0;
+  border-radius: var(--radius-md);
+}
+
+.kartu-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+}
+
+.kartu-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border: var(--border-width) solid var(--color-text);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  line-height: 0;
+}
+
+.kartu-back {
+  background-color: var(--color-pink);
+}
+
+.kartu-front {
+  transform: rotateY(180deg);
+  background-color: var(--color-surface);
+}
+
+.kartu-card.is-matched .kartu-front {
+  background-color: var(--color-success-bg);
+}
+
+.kartu-name {
+  font-size: 11px;
+  font-weight: var(--weight-bold);
+  line-height: 1.1;
+  color: var(--color-text);
+}

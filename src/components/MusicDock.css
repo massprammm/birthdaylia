@@ -1,0 +1,121 @@
+.music-dock {
+  position: absolute;
+  right: 0;
+  top: calc(var(--safe-area-top) + 74px);
+  z-index: 900;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  pointer-events: none;
+}
+
+.music-dock > * {
+  pointer-events: auto;
+}
+
+.music-dock-logo {
+  width: 44px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding-left: 9px;
+  color: var(--color-text);
+  background-color: var(--color-surface);
+  border: 2.5px solid var(--color-text);
+  border-right: none;
+  border-radius: 14px 0 0 14px;
+  box-shadow: -2px 3px 0 var(--color-text);
+  opacity: 0.82;
+  transition: opacity 180ms ease, background-color 180ms ease;
+}
+
+.music-dock-logo:hover,
+.music-dock-logo.is-open {
+  opacity: 1;
+}
+
+.music-dock-logo.is-open {
+  background-color: var(--color-pink);
+  border-radius: 14px;
+  margin-right: 8px;
+  border-right: 2.5px solid var(--color-text);
+  box-shadow: var(--shadow-sm);
+  justify-content: center;
+  padding-left: 0;
+}
+
+.music-dock-logo.is-nudging {
+  animation: dock-nudge 1.8s ease-in-out infinite;
+}
+
+@keyframes dock-nudge {
+  0%, 70%, 100% {
+    transform: translateX(14px);
+  }
+  80% {
+    transform: translateX(2px);
+  }
+  90% {
+    transform: translateX(10px);
+  }
+}
+
+.music-dock-panel {
+  min-height: 48px;
+  padding: 0 16px;
+  font-size: var(--text-sm);
+  font-weight: var(--weight-bold);
+  color: var(--color-text);
+  white-space: nowrap;
+  background-color: var(--color-surface);
+  border: 2.5px solid var(--color-text);
+  border-radius: 14px;
+  box-shadow: var(--shadow-sm);
+}
+
+.music-dock-panel.is-disabled {
+  background-color: var(--color-cream);
+  box-shadow: none;
+}
+
+/* Equalizer mini saat musik menyala */
+.music-bars {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 3px;
+  height: 18px;
+}
+
+.music-bars i {
+  width: 4px;
+  height: 100%;
+  background-color: var(--color-text);
+  border-radius: 2px;
+  transform-origin: bottom;
+  animation: bars 0.9s ease-in-out infinite;
+}
+
+.music-bars i:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.music-bars i:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes bars {
+  0%, 100% {
+    transform: scaleY(0.3);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .music-dock-logo.is-nudging,
+  .music-bars i {
+    animation: none;
+  }
+}

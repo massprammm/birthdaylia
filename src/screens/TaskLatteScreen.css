@@ -1,0 +1,36 @@
+.task-latte-screen {
+  background-color: var(--color-cream);
+  padding-bottom: calc(var(--safe-area-bottom) + var(--space-4));
+  gap: var(--space-3);
+}
+
+.latte-stage {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 0;
+}
+
+.latte-cup-wrap {
+  position: relative;
+  width: min(100%, 340px);
+  aspect-ratio: 1;
+}
+
+.latte-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  cursor: crosshair;
+}
+
+.latte-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-3);
+  flex-shrink: 0;
+}

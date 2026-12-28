@@ -1,0 +1,78 @@
+.splash-screen {
+  background: linear-gradient(180deg, var(--color-pink) 0%, var(--color-cream) 68%);
+  justify-content: space-between;
+  align-items: center;
+  padding-top: calc(var(--safe-area-top) + 48px);
+  padding-bottom: calc(var(--safe-area-bottom) + var(--space-8));
+}
+
+.splash-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: var(--space-4);
+  text-align: center;
+  width: 100%;
+}
+
+.splash-date {
+  display: inline-block;
+  font-family: var(--font-hud);
+  font-size: 10px;
+  letter-spacing: 0.04em;
+  color: var(--color-text);
+  background-color: var(--color-surface);
+  border: 2px solid var(--color-text);
+  border-radius: var(--radius-sm);
+  padding: 6px 12px;
+  box-shadow: var(--shadow-sm);
+}
+
+.splash-gift-btn {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-3);
+  border-radius: var(--radius-xl);
+}
+
+.splash-heart-float {
+  position: absolute;
+  pointer-events: none;
+}
+
+.splash-heart-left {
+  top: 12px;
+  left: -4px;
+}
+
+.splash-heart-right {
+  bottom: 24px;
+  right: -2px;
+}
+
+.splash-title {
+  font-size: 36px;
+  font-weight: var(--weight-bold);
+  color: var(--color-text);
+  letter-spacing: -0.02em;
+}
+
+.splash-subtitle {
+  margin-top: var(--space-2);
+  font-size: var(--text-base);
+  font-weight: var(--weight-medium);
+  color: #6B4A53;
+  max-width: 260px;
+}
+
+.splash-footer {
+  width: 100%;
+}
+
+.splash-button {
+  width: 100%;
+}

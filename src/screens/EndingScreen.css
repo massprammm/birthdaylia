@@ -1,0 +1,213 @@
+.ending-screen {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(180deg, var(--color-pink) 0%, var(--color-cream) 48%);
+}
+
+.ending-awning-wrap {
+  width: 100%;
+  height: 36px;
+  line-height: 0;
+}
+
+.ending-container {
+  padding: var(--space-4) var(--content-padding) calc(40px + var(--safe-area-bottom));
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.ending-hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+}
+
+.ending-lia-badge {
+  width: 84px;
+  height: 84px;
+  border-radius: var(--radius-xl);
+  background-color: var(--color-surface);
+  border: var(--border-width) solid var(--color-text);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ending-title {
+  font-size: var(--text-xl);
+  color: var(--color-text);
+}
+
+.ending-subtitle {
+  font-size: var(--text-sm);
+  font-weight: var(--weight-medium);
+  color: #6B4A53;
+  max-width: 300px;
+}
+
+.voucher-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.voucher-card {
+  position: relative;
+  width: 100%;
+  min-height: 98px;
+  padding: 14px 16px;
+  background-color: var(--color-surface);
+  border: var(--border-width) solid var(--color-text);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  text-align: left;
+  transition: background-color 200ms ease, box-shadow 140ms ease;
+}
+
+.voucher-card:active:not(.is-claimed) {
+  box-shadow: 0 1px 0 var(--color-text);
+}
+
+.voucher-card.is-claimed {
+  background-color: var(--color-success-bg);
+  box-shadow: var(--shadow-sm);
+  cursor: default;
+}
+
+/* Cekungan tiket kiri-kanan */
+.voucher-notch {
+  position: absolute;
+  top: 50%;
+  width: 14px;
+  height: 14px;
+  margin-top: -7px;
+  border-radius: 999px;
+  background-color: var(--color-cream);
+  border: 2.2px solid var(--color-text);
+}
+
+.voucher-notch-left {
+  left: -9px;
+}
+
+.voucher-notch-right {
+  right: -9px;
+}
+
+.voucher-icon-box {
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-md);
+  border: 2px solid var(--color-text);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  line-height: 0;
+}
+
+.voucher-matcha .voucher-icon-box {
+  background-color: var(--color-matcha);
+}
+
+.voucher-pink .voucher-icon-box {
+  background-color: var(--color-pink);
+}
+
+.voucher-cream .voucher-icon-box {
+  background-color: var(--color-cream);
+}
+
+.voucher-divider {
+  width: 0;
+  align-self: stretch;
+  border-left: 2px dashed rgba(74, 46, 53, 0.3);
+}
+
+.voucher-body {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.voucher-title {
+  font-size: var(--text-base);
+  font-weight: var(--weight-bold);
+  color: var(--color-text);
+  line-height: 1.25;
+}
+
+.voucher-desc {
+  font-size: 13px;
+  font-weight: var(--weight-medium);
+  color: #6B4A53;
+  line-height: 1.35;
+}
+
+.voucher-status-row {
+  margin-top: 4px;
+  display: flex;
+  align-items: center;
+}
+
+.voucher-cta {
+  display: inline-block;
+  font-family: var(--font-hud);
+  font-size: 9px;
+  color: var(--color-text);
+  background-color: var(--color-pink);
+  border: 1.8px solid var(--color-text);
+  border-radius: 6px;
+  padding: 4px 8px;
+}
+
+.voucher-stamp {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-family: var(--font-hud);
+  font-size: 9px;
+  color: var(--color-text);
+  background-color: var(--color-surface);
+  border: 2px solid var(--color-text);
+  border-radius: 6px;
+  padding: 4px 8px;
+}
+
+.ending-celebrate-wrap {
+  position: relative;
+  min-height: 8px;
+}
+
+.ending-final-card {
+  background-color: var(--color-pink);
+  border: var(--border-width) solid var(--color-text);
+  border-radius: var(--radius-lg);
+  padding: 14px 16px;
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+}
+
+.ending-final-text {
+  font-size: var(--text-base);
+  font-weight: var(--weight-bold);
+  color: var(--color-text);
+  line-height: 1.4;
+}
+
+.ending-footer {
+  margin-top: var(--space-2);
+}
+
+.ending-back-btn {
+  width: 100%;
+}

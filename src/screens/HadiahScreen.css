@@ -1,0 +1,288 @@
+.hadiah-screen {
+  width: 100%;
+  height: 100%;
+  background-color: var(--color-cream);
+}
+
+.hadiah-awning-wrap {
+  width: 100%;
+  height: 36px;
+  line-height: 0;
+}
+
+.hadiah-state-wrap {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-4);
+  text-align: center;
+}
+
+.hadiah-skeleton-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 130px);
+  gap: var(--space-4);
+}
+
+.hadiah-skeleton {
+  height: 165px;
+  border-radius: var(--radius-sm);
+  border: 2px solid var(--color-text);
+}
+
+.hadiah-state-text {
+  font-size: var(--text-base);
+  font-weight: var(--weight-bold);
+  color: var(--color-text);
+}
+
+.hadiah-content {
+  padding: var(--space-6) var(--content-padding) calc(84px + var(--safe-area-bottom));
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+}
+
+.hadiah-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.section-title {
+  font-size: var(--text-xl);
+  text-align: center;
+  color: var(--color-text);
+}
+
+.section-hint {
+  font-size: var(--text-sm);
+  font-weight: var(--weight-medium);
+  text-align: center;
+  color: #6B4A53;
+  margin-top: -10px;
+}
+
+/* Polaroids */
+.polaroids-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-4);
+}
+
+.polaroid-centered {
+  display: flex;
+  justify-content: center;
+}
+
+.polaroid-centered .polaroid-btn {
+  width: 56%;
+}
+
+.polaroid-btn {
+  width: 100%;
+  aspect-ratio: 4 / 5.1;
+  perspective: 1000px;
+  padding: 0;
+  border-radius: var(--radius-sm);
+}
+
+.polaroid-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+}
+
+.polaroid-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  background-color: var(--color-surface);
+  border: 2.2px solid var(--color-text);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-md);
+}
+
+.polaroid-front {
+  padding: 10px 10px 32px;
+  display: flex;
+  flex-direction: column;
+}
+
+.polaroid-frame {
+  flex: 1;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 4px;
+  border: 1.5px solid rgba(74, 46, 53, 0.2);
+  background-color: var(--color-pink);
+}
+
+.polaroid-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.photo-loading {
+  width: 100%;
+  height: 100%;
+}
+
+.photo-placeholder {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(155deg, var(--color-pink) 0%, var(--color-cream) 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 8px;
+  text-align: center;
+}
+
+.photo-placeholder-title {
+  font-size: var(--text-sm);
+  font-weight: var(--weight-bold);
+  color: var(--color-text);
+}
+
+.photo-placeholder-note {
+  font-size: 11px;
+  font-weight: var(--weight-medium);
+  color: #6B4A53;
+}
+
+.polaroid-foot-label {
+  position: absolute;
+  bottom: 8px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 11px;
+  font-weight: var(--weight-bold);
+  color: #6B4A53;
+}
+
+.polaroid-back {
+  transform: rotateY(180deg);
+  padding: 16px 12px;
+  background-color: var(--color-cream);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.polaroid-caption {
+  font-size: var(--text-sm);
+  font-weight: var(--weight-bold);
+  color: var(--color-text);
+  text-align: center;
+  line-height: 1.45;
+}
+
+/* Poem Card (Kartu Menu) */
+.poem-card {
+  background-color: var(--color-surface);
+  border: var(--border-width) solid var(--color-text);
+  border-radius: var(--radius-lg);
+  padding: var(--space-8) var(--space-6);
+  box-shadow: var(--shadow-md);
+  text-align: left;
+  position: relative;
+}
+
+.poem-menu-tag {
+  display: block;
+  width: fit-content;
+  margin: 0 auto var(--space-3);
+  font-family: var(--font-hud);
+  font-size: 9px;
+  color: var(--color-text);
+  background-color: var(--color-pink);
+  border: 2px solid var(--color-text);
+  border-radius: 6px;
+  padding: 4px 10px;
+}
+
+.poem-title {
+  font-family: var(--font-poem);
+  font-size: var(--text-3xl);
+  font-weight: var(--weight-bold);
+  color: var(--color-text);
+  text-align: center;
+  margin-bottom: var(--space-3);
+}
+
+.poem-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: var(--space-6);
+}
+
+.poem-divider span {
+  height: 2px;
+  width: 56px;
+  background-color: var(--color-pink-dark);
+}
+
+.poem-content {
+  font-family: var(--font-poem);
+  font-size: 18px;
+  line-height: var(--leading-relaxed);
+  color: var(--color-text);
+}
+
+.poem-stanza {
+  margin-bottom: 22px;
+  white-space: pre-line;
+}
+
+.poem-stanza:last-child {
+  margin-bottom: 0;
+}
+
+/* Struk Kasir */
+.struk-wrapper {
+  filter: drop-shadow(0 6px 14px rgba(74, 46, 53, 0.14));
+}
+
+.receipt-edge {
+  display: block;
+  width: 100%;
+  height: 12px;
+}
+
+.receipt-edge.is-bottom {
+  transform: rotate(180deg);
+}
+
+.struk-card {
+  background-color: var(--color-surface);
+  padding: var(--space-6) var(--space-4);
+  border-left: 1.5px dashed rgba(74, 46, 53, 0.25);
+  border-right: 1.5px dashed rgba(74, 46, 53, 0.25);
+}
+
+.struk-content {
+  font-family: var(--font-hud);
+  font-size: clamp(8px, 2.35vw, 10px);
+  line-height: 1.6;
+  color: var(--color-text);
+  white-space: pre;
+  overflow-x: auto;
+  margin: 0;
+}
+
+.hadiah-button {
+  width: 100%;
+}

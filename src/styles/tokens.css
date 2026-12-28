@@ -1,0 +1,88 @@
+:root {
+  /* Primary palette (sesuai docs/design.md) */
+  --color-pink: #FFD6E5;
+  --color-pink-dark: #FF8FBA;
+  --color-cream: #FFF7F0;
+  --color-coffee: #6B4A3A;
+  --color-matcha: #B8D8A8;
+  --color-text: #4A2E35;
+
+  /* Semantic colors */
+  --color-background: var(--color-cream);
+  --color-surface: #FFFFFF;
+  --color-primary: var(--color-pink-dark);
+  --color-accent: var(--color-pink);
+  --color-error: #C93B4B;
+  --color-error-bg: #FFE7EA;
+  --color-success: #3E7A38;
+  --color-success-bg: #E5F4DF;
+
+  /* Alpha variants */
+  --color-overlay: rgba(74, 46, 53, 0.18);
+  --color-shadow: rgba(74, 46, 53, 0.14);
+
+  /* Typography */
+  --font-body: 'Quicksand', system-ui, -apple-system, sans-serif;
+  --font-hud: 'Press Start 2P', monospace;
+  --font-poem: 'Crimson Text', Georgia, serif;
+
+  /* Font sizes */
+  --text-xs: 12px;
+  --text-sm: 14px;
+  --text-base: 16px;
+  --text-lg: 20px;
+  --text-xl: 24px;
+  --text-2xl: 32px;
+  --text-3xl: 40px;
+
+  /* Line heights */
+  --leading-tight: 1.2;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.8;
+
+  /* Font weights */
+  --weight-normal: 400;
+  --weight-medium: 500;
+  --weight-bold: 700;
+
+  /* Spacing scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* Layout */
+  --max-width: 420px;
+  --content-padding: 20px;
+  --viewport-height: 100dvh;
+  --safe-area-top: env(safe-area-inset-top, 0px);
+  --safe-area-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-area-left: env(safe-area-inset-left, 0px);
+  --safe-area-right: env(safe-area-inset-right, 0px);
+
+  /* Touch targets */
+  --touch-min: 48px;
+  --button-height: 54px;
+  --icon-button: 48px;
+
+  /* Border radius (variasi untuk hierarki) */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 26px;
+  --radius-full: 9999px;
+
+  /* Borders */
+  --border-width: 2.5px;
+  --border-color: var(--color-text);
+
+  /* Tactile game-card shadows */
+  --shadow-sm: 0 2px 0 var(--color-text);
+  --shadow-md: 0 4px 0 var(--color-text);
+  --shadow-soft: 0 8px 20px var(--color-shadow);
+  --shadow-inner: inset 0 2px 4px rgba(74, 46, 53, 0.08);
+}

@@ -1,0 +1,108 @@
+.login-screen {
+  background-color: var(--color-cream);
+  justify-content: center;
+  padding-top: calc(var(--safe-area-top) + 46px);
+  padding-bottom: calc(var(--safe-area-bottom) + var(--space-6));
+}
+
+.login-content {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.login-avatar-wrap {
+  display: flex;
+  justify-content: center;
+}
+
+.login-avatar-badge {
+  width: 108px;
+  height: 108px;
+  border-radius: var(--radius-xl);
+  background-color: var(--color-surface);
+  border: var(--border-width) solid var(--color-text);
+  box-shadow: var(--shadow-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 240ms ease;
+}
+
+.login-avatar-badge.revealed {
+  background-color: var(--color-pink);
+}
+
+.login-title {
+  font-size: var(--text-xl);
+  text-align: center;
+  color: var(--color-text);
+}
+
+.login-subtitle {
+  margin-top: 6px;
+  font-size: var(--text-sm);
+  text-align: center;
+  color: #6B4A53;
+}
+
+.login-card-wrap {
+  width: 100%;
+}
+
+.login-form {
+  width: 100%;
+  background-color: var(--color-surface);
+  border: var(--border-width) solid var(--color-text);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+  box-shadow: var(--shadow-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.date-dots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-top: -6px;
+}
+
+.date-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  border: 2px solid var(--color-text);
+  background-color: var(--color-cream);
+  transition: background-color 140ms ease, transform 140ms ease;
+}
+
+.date-dot.filled {
+  background-color: var(--color-pink-dark);
+  transform: scale(1.1);
+}
+
+.date-dot.gap-after {
+  margin-right: 8px;
+}
+
+.login-error-box {
+  background-color: var(--color-error-bg);
+  border: 2px solid var(--color-error);
+  color: var(--color-text);
+  border-radius: var(--radius-md);
+  padding: 10px 14px;
+  font-size: var(--text-sm);
+  font-weight: var(--weight-bold);
+  text-align: center;
+  overflow: hidden;
+}
+
+.login-submit {
+  width: 100%;
+  margin-top: var(--space-2);
+}

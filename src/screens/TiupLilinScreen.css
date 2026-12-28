@@ -1,0 +1,101 @@
+.tiup-lilin-screen {
+  background: linear-gradient(180deg, var(--color-cream) 0%, var(--color-pink) 100%);
+  padding-top: calc(var(--safe-area-top) + 64px);
+  padding-bottom: calc(var(--safe-area-bottom) + var(--space-6));
+}
+
+.tiup-lilin-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.tiup-header {
+  text-align: center;
+}
+
+.tiup-lilin-title {
+  font-size: var(--text-2xl);
+  color: var(--color-text);
+  margin-bottom: 6px;
+}
+
+.tiup-lilin-sub {
+  font-size: var(--text-sm);
+  font-weight: var(--weight-medium);
+  color: #6B4A53;
+}
+
+.tiup-cake-stage {
+  position: relative;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-2) 0;
+}
+
+.mic-meter-card {
+  width: 100%;
+  background-color: var(--color-surface);
+  border: 2px solid var(--color-text);
+  border-radius: var(--radius-md);
+  padding: 10px 14px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.mic-meter-head {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: var(--text-sm);
+  font-weight: var(--weight-bold);
+  color: var(--color-text);
+}
+
+.mic-meter-track {
+  width: 100%;
+  height: 10px;
+  background-color: var(--color-cream);
+  border: 2px solid var(--color-text);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.mic-meter-fill {
+  height: 100%;
+  background-color: var(--color-pink-dark);
+  border-radius: 4px;
+}
+
+.mic-fallback-note {
+  font-size: var(--text-sm);
+  font-weight: var(--weight-bold);
+  color: var(--color-text);
+  background-color: var(--color-surface);
+  border: 2px solid var(--color-text);
+  border-radius: var(--radius-md);
+  padding: 10px 14px;
+  text-align: center;
+}
+
+.tiup-actions {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.tiup-fallback-wrap {
+  width: 100%;
+}
+
+.tiup-btn {
+  width: 100%;
+}

@@ -1,0 +1,17 @@
+.hud {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  background-color: var(--color-surface);
+  border: 2px solid var(--color-text);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.hud-heart {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 0;
+}
